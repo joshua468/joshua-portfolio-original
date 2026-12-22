@@ -37,7 +37,7 @@ const serviceGroups = ["Design", "Strategy", "Build", "AI"].map((category) => ({
 }))
 
 const stats = [
-  { value: "1+", label: "Years Experience" },
+  { value: "2+", label: "Years Experience" },
   { value: "1", label: "Products Shipped" },
   { value: "2", label: "Startups Helped" },
   { value: "4", label: "Products Live" },
