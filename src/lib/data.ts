@@ -2,6 +2,7 @@ export const personal = {
   name: "Adegbesan Joshua Temitope",
   shortName: "Joshua Temitope",
   location: "Lagos, Nigeria",
+  street: "24 Admiralty Way, Lekki Phase 1, Lagos, Nigeria",
   title: "AI Product Designer • Builder • Product Strategist",
   email: "joshuaadegbesan00@gmail.com",
   linkedin: "https://linkedin.com/in/adegbesan-joshua-95384b220",

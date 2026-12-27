@@ -151,7 +151,8 @@ export default function Contact() {
                 <div>
                   {[
                     { icon: "mail", label: "Email", value: personal.email, href: `mailto:${personal.email}` },
-                    { icon: "pin", label: "Location", value: "Lagos, Nigeria" },
+                    { icon: "pin", label: "Address", value: personal.street },
+                    { icon: "pin", label: "Location", value: personal.location },
                     { icon: "clock", label: "Working hours", value: "Mon – Fri, 9am – 6pm WAT" },
                   ].map((item) => (
                     <div key={item.label} className="info-row">
