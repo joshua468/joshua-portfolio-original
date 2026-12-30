@@ -27,10 +27,19 @@ const mono = Fragment_Mono({
 })
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://adegbesan-joshua-portfolio.vercel.app"),
   title: "Joshua Temitope — AI Product Designer",
   description:
     "AI Product Designer and Builder based in Lagos, Nigeria. I design AI-powered products, define product logic, and build real applications.",
   openGraph: {
+    title: "Joshua Temitope — AI Product Designer",
+    description: "I design AI-powered products, define product logic, and build real applications.",
+    url: "/",
+    siteName: "Joshua Temitope",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
     title: "Joshua Temitope — AI Product Designer",
     description: "I design AI-powered products, define product logic, and build real applications.",
   },
