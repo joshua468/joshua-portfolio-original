@@ -2,7 +2,7 @@
 
 import Image from "next/image"
 
-const images = Array.from({ length: 62 }, (_, i) => ({
+const images = Array.from({ length: 92 }, (_, i) => ({
   src: `/${i + 1}.png`,
   alt: `Design ${i + 1}`,
 }))

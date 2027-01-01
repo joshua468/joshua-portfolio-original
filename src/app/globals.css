@@ -534,12 +534,12 @@ img { display: block; max-width: 100%; }
 }
 
 .design-marquee { position: relative; overflow: hidden; padding: 20px 0; -webkit-mask-image: linear-gradient(to right, transparent, #000 6%, #000 94%, transparent); mask-image: linear-gradient(to right, transparent, #000 6%, #000 94%, transparent); }
-.design-marquee-track { display: flex; gap: 20px; width: max-content; animation: marquee 70s linear infinite; }
+.design-marquee-track { display: flex; gap: 20px; width: max-content; animation: marquee 104s linear infinite; }
 .design-marquee:hover .design-marquee-track { animation-play-state: paused; }
 @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
 .design-screen { position: relative; width: 208px; height: 452px; flex-shrink: 0; border: 1px solid var(--hairline); border-radius: var(--radius); background: var(--panel); overflow: hidden; }
 .design-screen-img { object-fit: cover; }
-@media (max-width: 809.98px) { .design-screen { width: 150px; height: 340px; } .design-marquee-track { gap: 10px; animation-duration: 50s; } }
+@media (max-width: 809.98px) { .design-screen { width: 150px; height: 340px; } .design-marquee-track { gap: 10px; animation-duration: 74s; } }
 
 .experience-list { border-top: 1px solid var(--hairline); }
 .experience-item { display: grid; grid-template-columns: 160px 1fr; gap: 40px; padding-block: 40px; border-bottom: 1px solid var(--hairline); }
