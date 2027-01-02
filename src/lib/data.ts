@@ -224,8 +224,8 @@ export const products = [
     url: "https://rallyx-psi.vercel.app/",
     iconBg: "rgba(34, 197, 94, 0.1)",
     iconColor: "#22C55E",
-    overview: "Live web application built and deployed on Vercel.",
-    tags: ["Web App", "Vercel"],
+    overview: "A lawn tennis web application built and deployed on Vercel.",
+    tags: ["Lawn Tennis", "Sports", "Web App"],
   },
   {
     slug: "convertdoc",
