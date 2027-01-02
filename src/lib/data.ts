@@ -218,6 +218,16 @@ export const products = [
     tags: ["Mobile App", "Expo", "Entertainment"],
   },
   {
+    slug: "rallyx",
+    name: "RallyX",
+    emoji: "flag",
+    url: "https://rallyx-psi.vercel.app/",
+    iconBg: "rgba(34, 197, 94, 0.1)",
+    iconColor: "#22C55E",
+    overview: "Live web application built and deployed on Vercel.",
+    tags: ["Web App", "Vercel"],
+  },
+  {
     slug: "convertdoc",
     name: "Convertdoc",
     emoji: "file",
